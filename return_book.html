@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions - Return Book</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .main-card {
+            background-color: white;
+            width: 850px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Top Header Navigation */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .header .title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .nav-link {
+            color: #0066cc;
+            text-decoration: underline;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        /* Layout Grid */
+        .dashboard-body {
+            display: flex;
+            min-height: 400px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 160px;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Form Content Area */
+        .form-content {
+            flex: 1;
+        }
+
+        .form-header {
+            padding: 10px;
+            font-size: 14px;
+            border-bottom: 1px solid #000;
+            background-color: #fff;
+        }
+
+        /* Table based form layout to match original UI */
+        .return-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .return-table td {
+            border: 1px solid #000;
+            padding: 8px 12px;
+            font-size: 13px;
+            vertical-align: middle;
+        }
+
+        .return-table input, .return-table select, .return-table textarea {
+            width: 95%;
+            padding: 5px;
+            border: 1px solid #888;
+            font-family: Arial, sans-serif;
+        }
+
+        .mandatory {
+            font-size: 11px;
+            color: black;
+            font-weight: normal;
+        }
+
+        .non-mandatory {
+            font-size: 11px;
+            color: #555;
+        }
+
+        /* Buttons Area */
+        .button-section {
+            padding: 30px;
+            display: flex;
+            justify-content: flex-start;
+            gap: 60px;
+        }
+
+        .btn {
+            width: 150px;
+            padding: 12px;
+            border: 1px solid #5a96ad;
+            border-radius: 25px; /* Pill shaped as seen in image */
+            color: black;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            background: linear-gradient(to bottom, #7bb8eb 0%, #4a91d1 100%);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.3);
+        }
+
+        .btn:hover {
+            background: linear-gradient(to bottom, #6aa8db 0%, #3a81c1 100%);
+        }
+
+        .logout-row {
+            text-align: right;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="header">
+            <span class="title">Transactions</span>
+            
+        </div>
+
+        <div class="dashboard-body">
+
+            <div class="form-content">
+                <div class="form-header">Return Book</div>
+                
+                <table class="return-table">
+                    <tr>
+                        <td width="30%">Enter Book Name</td>
+                        <td>
+                            <select>
+                                <option>Drop Down</option>
+                            </select>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Enter Author</td>
+                        <td><textarea rows="1" placeholder="Text Area"></textarea></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Serial No</td>
+                        <td>
+                            <select>
+                                <option>Drop Down</option>
+                            </select>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Issue Date</td>
+                        <td><input type="text" placeholder="Text Box"></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Return Date</td>
+                        <td><input type="date"></td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        <td>Remarks</td>
+                        <td><textarea rows="2" placeholder="Text Box/area"></textarea></td>
+                        
+                    </tr>
+                </table>
+
+                <div class="button-section">
+                    <button class="btn">Cancel</button>
+                    <button class="btn">Confirm</button>
+                </div>
+
+                <div class="logout-row">
+                    <span class="nav-link" style="font-size: 11px;">Back</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

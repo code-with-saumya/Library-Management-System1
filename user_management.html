@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Management</title>
+
+<script>
+
+function validateUser(){
+
+let name=document.getElementById("name").value
+
+if(name==""){
+alert("Name is mandatory")
+return false
+}
+
+alert("User Saved")
+return true
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h2>User Management</h2>
+
+<form onsubmit="return validateUser()">
+
+<input type="radio" name="user" checked> New User
+<input type="radio" name="user"> Existing User
+
+<br><br>
+
+Name<br>
+<input type="text" id="name">
+
+<br><br>
+
+<button type="submit">Save</button>
+
+</form>
+
+</body>
+</html>

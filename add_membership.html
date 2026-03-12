@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Membership</title>
+
+<script>
+function validateForm(){
+
+let name=document.getElementById("name").value
+let email=document.getElementById("email").value
+
+if(name=="" || email==""){
+alert("All fields are mandatory")
+return false
+}
+
+alert("Membership Added Successfully")
+return true
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Add Membership</h2>
+
+<form onsubmit="return validateForm()">
+
+Name<br>
+<input type="text" id="name"><br><br>
+
+Email<br>
+<input type="text" id="email"><br><br>
+
+Membership Duration<br>
+
+<input type="radio" name="duration" checked> 6 Months
+<input type="radio" name="duration"> 1 Year
+<input type="radio" name="duration"> 2 Years
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

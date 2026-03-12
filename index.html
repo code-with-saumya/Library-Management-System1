@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management System Login</title>
+
+<style>
+
+/* Page background */
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+}
+
+/* Card container */
+
+.login-card{
+background:white;
+padding:30px;
+width:350px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+color:#333;
+}
+
+/* Inputs */
+
+label{
+font-weight:bold;
+}
+
+input[type="text"],
+input[type="password"]{
+
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border-radius:5px;
+border:1px solid #ccc;
+
+}
+
+/* Radio section */
+
+.radio-group{
+margin-bottom:15px;
+}
+
+/* Buttons */
+
+.button-group{
+display:flex;
+justify-content:space-between;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:14px;
+}
+
+.cancel-btn{
+background:#e74c3c;
+color:white;
+}
+
+.login-btn{
+background:#2ecc71;
+color:white;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+/* Error message */
+
+.error{
+color:red;
+font-size:14px;
+text-align:center;
+}
+
+</style>
+
+
+<script>
+
+function validateLogin(){
+
+let username = document.getElementById("username").value
+let password = document.getElementById("password").value
+let error = document.getElementById("error")
+
+error.innerHTML=""
+
+if(username=="" || password==""){
+error.innerHTML="Username and Password are required"
+return false
+}
+
+/* get selected role */
+
+let role = document.querySelector('input[name="role"]:checked').value
+
+/* redirect based on role */
+
+if(role=="admin"){
+window.location.href="admin_home.html"
+}
+
+else{
+window.location.href="user_home.html"
+}
+
+return false
+}
+
+function clearForm(){
+
+document.getElementById("username").value=""
+document.getElementById("password").value=""
+document.getElementById("error").innerHTML=""
+
+}
+
+</script>
+
+</head>
+
+
+<body>
+
+<div class="login-card">
+
+<h2>Library Management System Login</h2>
+
+<form onsubmit="return validateLogin()">
+
+<label>Username</label>
+<input type="text" id="username">
+
+<label>Password</label>
+<input type="password" id="password">
+
+
+<div class="radio-group">
+
+<label>Login As:</label><br>
+
+<input type="radio" name="role" value="user" checked> User
+<input type="radio" name="role" value="admin"> Admin
+
+</div>
+
+
+<p id="error" class="error"></p>
+
+
+<div class="button-group">
+
+<button type="button" class="cancel-btn" onclick="clearForm()">Cancel</button>
+
+<button type="submit" class="login-btn">Login</button>
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>

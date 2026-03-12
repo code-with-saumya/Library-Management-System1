@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master List of Books - Reports</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            width: 1100px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header Navigation */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .nav-link {
+            color: #0066cc;
+            text-decoration: underline;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .header-title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Main Content Layout */
+        .main-content {
+            display: flex;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            width: 200px;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Table Area */
+        .table-area {
+            flex: 1;
+        }
+
+        .table-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px;
+            border-bottom: 2px solid #000;
+        }
+
+        /* Master Data Table */
+        .master-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .master-table th, .master-table td {
+            border: 1px solid #000;
+            padding: 12px 8px;
+            text-align: left;
+            font-size: 12px;
+            height: 40px; /* Matching the tall rows in the image */
+        }
+
+        .master-table th {
+            background-color: #fff;
+            font-weight: bold;
+        }
+
+        /* Bottom Section */
+        .bottom-section {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn-back {
+            width: 100px;
+            padding: 8px;
+            border: 1px solid #5a96ad;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            background: linear-gradient(to bottom, #7bb8eb 0%, #4a91d1 100%);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.3);
+        }
+
+        .logout-link {
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        /* Footer Notes */
+        .footer-notes {
+            padding: 15px 20px;
+            font-size: 12px;
+            border-top: 1px solid #eee;
+            background-color: #fafafa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <span class="header-title">Reports</span>
+            
+        </div>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <span class="nav-link">Master List of Books</span>
+                <span class="nav-link">Master List of Movies</span>
+                <span class="nav-link">Master List of Memberships</span>
+                <div style="height: 20px;"></div> <span class="nav-link">Active Issues</span>
+                <span class="nav-link">Overdue returns</span>
+                <span class="nav-link">Issue Requests</span>
+            </div>
+
+            <div class="table-area">
+                <div class="table-title">Master List of Books</div>
+                <table class="master-table">
+                    <thead>
+                        <tr>
+                            <th>Serial No</th>
+                            <th>Name of Book</th>
+                            <th>Author Name</th>
+                            <th>Category</th>
+                            <th>Status</th>
+                            <th>Cost</th>
+                            <th>Procurement Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+
+                <div class="bottom-section">
+                    <button class="btn-back">Back</button>
+                    <span class="nav-link logout-link">Back</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

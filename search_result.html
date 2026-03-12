@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions - Book Availability</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .main-card {
+            background-color: white;
+            width: 900px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Header Navigation */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ddd;
+            background-color: #fff;
+        }
+
+        .header .title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .nav-link {
+            color: #0066cc;
+            text-decoration: underline;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        /* Dashboard Body Layout */
+        .dashboard-body {
+            display: flex;
+            min-height: 400px;
+        }
+
+        /* Left Sidebar Menu */
+        .sidebar {
+            width: 150px;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* Content Area */
+        .content {
+            flex: 1;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .table-header-title {
+            padding: 10px;
+            font-size: 14px;
+            border-bottom: 1px solid #000;
+            background-color: #fff;
+        }
+
+        /* Data Table */
+        .book-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .book-table th, .book-table td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+            font-size: 13px;
+        }
+
+        .book-table th {
+            background-color: #f9f9f9;
+        }
+
+        /* Action Buttons Area */
+        .button-section {
+            padding: 30px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            width: 120px;
+            padding: 10px;
+            border: 1px solid #5a96ad;
+            border-radius: 6px;
+            color: black;
+            font-size: 14px;
+            cursor: pointer;
+            background: linear-gradient(to bottom, #7bb8eb 0%, #4a91d1 100%);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.3);
+        }
+
+        .logout-container {
+            text-align: right;
+            padding: 10px;
+            margin-top: auto;
+        }
+
+        /* Footer Notes */
+        .footer-notes {
+            padding: 20px;
+            font-size: 12px;
+            color: #333;
+            border-top: 1px solid #eee;
+            line-height: 1.6;
+        }
+
+        .note-item {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="header">
+            <span class="title">Transactions</span>
+            <span class="nav-link">Home</span>
+        </div>
+
+        <div class="dashboard-body">
+
+            <div class="content">
+                <div class="table-header-title">Book Availability</div>
+                <table class="book-table">
+                    <thead>
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Author Name</th>
+                            <th>Serial Number</th>
+                            <th>Available</th>
+                            <th>Select to issue the book</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Harry Potter</td>
+                            <td>J. K. Rowling</td>
+                            <td>101</td>
+                            <td>Y</td>
+                            <td><input type="radio" name="issue"> radio button</td>
+                        </tr>
+                        <tr>
+                            <td>Code Complete</td>
+                            <td>Steve McConnell</td>
+                            <td>102</td>
+                            <td>Y</td>
+                            <td><input type="radio" name="issue"> radio button</td>
+                        </tr>
+                        <tr>
+                            <td>Python Crash Course</td>
+                            <td>Eric Matthes</td>
+                            <td>103</td>
+                            <td>Y</td>
+                            <td><input type="radio" name="issue"> radio button</td>
+                        </tr>
+                        <tr>
+                            <td>Clean Code</td>
+                            <td>Robert C. Martin</td>
+                            <td>104</td>
+                            <td>N</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="button-section">
+                    <button class="btn">Search</button>
+                    <button class="btn">Cancel</button>
+                </div>
+
+                <div class="logout-container">
+                    <span class="nav-link">Back</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

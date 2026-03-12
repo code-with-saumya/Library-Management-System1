@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Update Membership</title>
+
+<script>
+function validateUpdate(){
+
+let number=document.getElementById("memberNo").value
+
+if(number==""){
+alert("Membership Number is mandatory")
+return false
+}
+
+alert("Membership Updated")
+return true
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Update Membership</h2>
+
+<form onsubmit="return validateUpdate()">
+
+Membership Number<br>
+<input type="text" id="memberNo"><br><br>
+
+Extend Membership<br>
+
+<input type="radio" name="extend" checked> 6 Months
+<input type="radio" name="extend"> Cancel Membership
+
+<br><br>
+
+<button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>

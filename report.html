@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Reports - Available Reports</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .report-card {
+            background-color: white;
+            width: 450px;
+            border: 1px solid #bbb;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        /* Header Navigation */
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+            background-color: #fff;
+        }
+
+        .nav-link {
+            color: #0056b3;
+            text-decoration: underline;
+            font-size: 13px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        /* Title Styling */
+        .report-title {
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: #fcfcfc;
+            border-bottom: 1px solid #000;
+        }
+
+        /* Reports List */
+        .report-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .report-item {
+            padding: 12px 20px;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+            color: #333;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .report-item:hover {
+            background-color: #f0f7ff;
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+        /* Bottom Row */
+        .card-footer {
+            display: flex;
+            justify-content: flex-end;
+            padding: 15px;
+            background-color: #fff;
+        }
+
+        .logout-link {
+            color: #0056b3;
+            text-decoration: underline;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="report-card">
+        <div class="card-header">
+            
+        </div>
+
+        <div class="report-title">Available Reports</div>
+
+        <ul class="report-list">
+            <li class="report-item">Master List of Books</li>
+            <li class="report-item">Master List of Movies</li>
+            <li class="report-item">Master List of Memberships</li>
+            <li class="report-item">Active Issues</li>
+            <li class="report-item">Overdue returns</li>
+            <li class="report-item">Pending Issue Requests</li>
+        </ul>
+
+        <div class="card-footer">
+            <span class="logout-link">Back</span>
+        </div>
+    </div>
+
+</body>
+</html>

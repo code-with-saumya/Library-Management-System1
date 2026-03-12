@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Book</title>
+
+<script>
+
+function validateBook(){
+
+let name=document.getElementById("bookname").value
+let author=document.getElementById("author").value
+
+if(name=="" || author==""){
+alert("All fields required")
+return false
+}
+
+alert("Book Added Successfully")
+return true
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h2>Add Book</h2>
+
+<form onsubmit="return validateBook()">
+
+<input type="radio" name="type" checked> Book
+<input type="radio" name="type"> Movie
+
+<br><br>
+
+Book Name<br>
+<input type="text" id="bookname"><br><br>
+
+Author Name<br>
+<input type="text" id="author"><br><br>
+
+<button type="submit">Add Book</button>
+
+</form>
+
+</body>
+</html>
